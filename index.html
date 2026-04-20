@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weekly Schedule</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">&#128197; WeeklyPlan</div>
+      <div id="week-label" class="week-label"></div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="add-form-section">
+      <div class="add-form">
+        <input type="text" id="task-input" placeholder="Task name..." maxlength="40" />
+        <select id="day-sel"></select>
+        <select id="time-sel"></select>
+        <select id="cat-sel">
+          <option value="work">Work</option>
+          <option value="study">Study</option>
+          <option value="health">Health</option>
+          <option value="personal">Personal</option>
+        </select>
+        <button id="add-btn">+ Add Task</button>
+        <button id="clear-btn" class="clear-btn">Clear All</button>
+      </div>
+      <p class="hint">&#128161; Click any empty cell in the grid to quick-add a task there.</p>
+    </section>
+
+    <div class="legend">
+      <div class="leg-item"><span class="leg-dot work-dot"></span>Work</div>
+      <div class="leg-item"><span class="leg-dot study-dot"></span>Study</div>
+      <div class="leg-item"><span class="leg-dot health-dot"></span>Health</div>
+      <div class="leg-item"><span class="leg-dot personal-dot"></span>Personal</div>
+      <span class="leg-hint">Click task to toggle done &nbsp;&bull;&nbsp; &times; to delete</span>
+    </div>
+
+    <div class="table-wrap">
+      <table id="grid">
+        <thead><tr id="thead-row"></tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>WeeklyPlan &mdash; HTML &bull; CSS &bull; JavaScript</p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
